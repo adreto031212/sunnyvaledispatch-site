@@ -1,0 +1,24 @@
+# Sunnyvale Dispatch
+
+> The Sunnyvale Dispatch is a free weekly email newsletter about Sunnyvale and Cupertino, CA, sent Thursdays at 6 AM Pacific and published by Neighborhood Press LLC. It covers city council decisions, land-use and permit notices, road and transit changes, school district news, openings and closings, with one section per neighborhood. Every item links its public source. It is researched and written with AI tools, and an editor reads every issue before it goes out.
+
+## Key pages
+- [This week in Sunnyvale and Cupertino](https://www.sunnyvaledispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Standards](https://www.sunnyvaledispatch.com/standards/): publisher, sources, sponsors, corrections
+- [Subscribe](https://www.sunnyvaledispatch.com/): free, one email a week
+
+## Neighborhoods
+- [Downtown Sunnyvale](https://www.sunnyvaledispatch.com/downtown-sunnyvale/): Historic Murphy Avenue between Washington and Evelyn avenues, with the Sunnyvale Caltrain station at its north end and Plaza del Sol on W. Evelyn Avenue.
+- [Heritage District](https://www.sunnyvaledispatch.com/heritage-district/): East of Sunnyvale Avenue between Evelyn Avenue and Old San Francisco Road, along Carroll Street, Bryan Avenue, Central Avenue and Wilson Avenue.
+- [Washington Park](https://www.sunnyvaledispatch.com/washington-park/): West of downtown between Sunset and Mathilda avenues along Washington and Iowa avenues, near Washington Park, with City Hall and the main library a few blocks south on Olive Avenue.
+- [SNAIL](https://www.sunnyvaledispatch.com/snail/): Between U.S. 101, Maude Avenue, Mathilda Avenue and Fair Oaks Avenue, along Arbor, Borregas, San Diego and Morse avenues; the name stands for Sunnyvale Neighbors of Arbor Including LaLinda.
+- [Lakewood Village](https://www.sunnyvaledispatch.com/lakewood-village/): North Sunnyvale above U.S. 101 on both sides of Lawrence Expressway, along Lakewood Drive and Lakehaven Drive, around Lakewood Park on Lakechime Drive.
+- [Cherry Chase](https://www.sunnyvaledispatch.com/cherry-chase/): West Sunnyvale between El Camino Real and Remington Drive, from Knickerbocker Drive east to Mary Avenue, along Heatherstone Way, Lynn Way and Parkington Avenue.
+- [Cherry Hill](https://www.sunnyvaledispatch.com/cherry-hill/): Southwest Sunnyvale between Remington Drive and Fremont Avenue, from Mary Avenue west toward Highway 85, around De Anza Park on Lime Drive and along Ticonderoga Drive.
+- [Ortega Park](https://www.sunnyvaledispatch.com/ortega-park/): South Sunnyvale between Sunnyvale-Saratoga Road and Wolfe Road, from Fremont Avenue to Homestead Road, with Ortega Park on Harrow Way and Panama Park off Carlisle Way.
+- [Raynor Park](https://www.sunnyvaledispatch.com/raynor-park/): Southeast Sunnyvale east of Wolfe Road between Fremont Avenue and Homestead Road, around Raynor Park on Quail Avenue, with Sunken Gardens Golf Course just north across Fremont.
+- [Heart of the City](https://www.sunnyvaledispatch.com/heart-of-the-city/): Stevens Creek Boulevard from Highway 85 east to the city limit, with Cupertino City Hall and the Cupertino Library on Torre Avenue, Memorial Park and the Quinlan Community Center.
+- [Vallco and North Vallco](https://www.sunnyvaledispatch.com/vallco-north-vallco/): East Cupertino on both sides of Interstate 280 near Wolfe Road, with Main Street Cupertino on Stevens Creek Boulevard and the Apple Park Visitor Center on North Tantau Avenue.
+- [Monta Vista](https://www.sunnyvaledispatch.com/monta-vista/): West Cupertino around Foothill Boulevard and the west end of Stevens Creek Boulevard, with Monta Vista Park and its recreation center on Voss Avenue.
+- [Rancho Rinconada](https://www.sunnyvaledispatch.com/rancho-rinconada/): Southeast Cupertino between Stevens Creek Boulevard and Bollinger Road, west of Lawrence Expressway, with Sterling Barnhart Park and the Rancho Rinconada recreation center on Chelmsford Drive.
+- [Jollyman](https://www.sunnyvaledispatch.com/jollyman/): The streets around Jollyman Park on South Stelling Road, south of Stevens Creek Boulevard, with the park's ball fields.
