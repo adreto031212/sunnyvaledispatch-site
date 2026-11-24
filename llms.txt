@@ -4,6 +4,7 @@
 
 ## Key pages
 - [This week in Sunnyvale and Cupertino](https://www.sunnyvaledispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Sunnyvale and Cupertino news](https://www.sunnyvaledispatch.com/news/): every story, newest first
 - [Standards](https://www.sunnyvaledispatch.com/standards/): publisher, sources, sponsors, corrections
 - [Subscribe](https://www.sunnyvaledispatch.com/): free, one email a week
 
@@ -22,3 +23,10 @@
 - [Monta Vista](https://www.sunnyvaledispatch.com/monta-vista/): West Cupertino around Foothill Boulevard and the west end of Stevens Creek Boulevard, with Monta Vista Park and its recreation center on Voss Avenue.
 - [Rancho Rinconada](https://www.sunnyvaledispatch.com/rancho-rinconada/): Southeast Cupertino between Stevens Creek Boulevard and Bollinger Road, west of Lawrence Expressway, with Sterling Barnhart Park and the Rancho Rinconada recreation center on Chelmsford Drive.
 - [Jollyman](https://www.sunnyvaledispatch.com/jollyman/): The streets around Jollyman Park on South Stelling Road, south of Stevens Creek Boulevard, with the park's ball fields.
+
+## Latest
+- [The Friends of the Sunnyvale Library hold a book sale at the Main Library this weekend](https://www.sunnyvaledispatch.com/news/2026-11-19-the-friends-of-the-sunnyvale-library-hold-a-book-sale-at-the-main-libr/) (2026-11-19)
+- [South Sunnyvale's tap water is coming from San Francisco's system until April 30](https://www.sunnyvaledispatch.com/news/2026-11-19-south-sunnyvale-s-tap-water-is-coming-from-san-francisco-s-system-unti/) (2026-11-19)
+- [Sunnyvale's bicycle and pedestrian commission picks one project idea for the City Council tonight](https://www.sunnyvaledispatch.com/news/2026-11-19-sunnyvale-s-bicycle-and-pedestrian-commission-picks-one-project-idea-f/) (2026-11-19)
+- [Next week, Sunnyvale's trash day slides one day after the holiday](https://www.sunnyvaledispatch.com/news/2026-11-19-next-week-sunnyvale-s-trash-day-slides-one-day-after-the-holiday/) (2026-11-19)
+- [sandbags before the next storm](https://www.sunnyvaledispatch.com/news/2026-11-19-sandbags-before-the-next-storm/) (2026-11-19)
